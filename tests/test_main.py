@@ -1,5 +1,7 @@
 import pytest
+
 from app.main import is_valid_url
+
 
 @pytest.mark.parametrize("address, expected", [
     ("https://google.com", True),

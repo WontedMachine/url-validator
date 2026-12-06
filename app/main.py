@@ -1,5 +1,6 @@
 from validators import url
 
+
 def is_valid_url(address: str) -> bool:
     if not isinstance(address, str):
         return False
